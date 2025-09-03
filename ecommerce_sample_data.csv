@@ -1,0 +1,21 @@
+OrderID,OrderDate,Product,Category,Region,Quantity,UnitPrice,Revenue
+1001,2025-01-01,Laptop,Electronics,North,2,600,1200
+1002,2025-01-02,Smartphone,Electronics,South,5,300,1500
+1003,2025-01-03,Headphones,Electronics,East,10,50,500
+1004,2025-01-04,Smartwatch,Electronics,West,3,200,600
+1005,2025-01-05,Tablet,Electronics,North,4,400,1600
+1006,2025-01-06,Camera,Electronics,South,2,500,1000
+1007,2025-01-07,Printer,Electronics,East,1,150,150
+1008,2025-01-08,Keyboard,Electronics,West,6,40,240
+1009,2025-01-09,Mouse,Electronics,North,8,20,160
+1010,2025-01-10,Monitor,Electronics,South,3,250,750
+1011,2025-01-11,Shoes,Fashion,East,12,60,720
+1012,2025-01-12,T-shirt,Fashion,West,7,20,140
+1013,2025-01-13,Jeans,Fashion,North,5,40,200
+1014,2025-01-14,Jacket,Fashion,South,4,100,400
+1015,2025-01-15,Backpack,Fashion,East,9,70,630
+1016,2025-01-16,Book,Books,West,11,15,165
+1017,2025-01-17,Perfume,Lifestyle,North,3,120,360
+1018,2025-01-18,Sunglasses,Lifestyle,South,6,80,480
+1019,2025-01-19,Washing Machine,Home Appliances,East,2,700,1400
+1020,2025-01-20,Refrigerator,Home Appliances,West,1,1000,1000
